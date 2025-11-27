@@ -1,0 +1,29 @@
+import React from 'react'
+import Logo from "../assets/Logo.svg"
+
+export default function Navbar() {
+  return (
+    <div>
+      <nav className='container flex justify-between items-center'>
+<a href="#!">
+  <img src={Logo} alt="" />
+</a>
+<ul className='flex gap-5 items-center'>
+  <li>
+    <a className='fond-bold text-[#696871]' href="#!">Home</a>
+  </li>
+  <li>
+    <a className='fond-bold text-[#696871]' href="#!">Features</a>
+  </li>
+  <li>
+    <a className='fond-bold text-[#696871]' href="#!">Pricing</a>
+  </li>
+  <li>
+    <a className='fond-bold text-[#696871]' href="#!">Blog</a>
+  </li>
+</ul>
+<button className='py-[19px] px-[60px] bg-[#FF7143] text-[#FFFFFF] rounded-md'>Get Started</button>
+      </nav>
+    </div>
+  )
+}
